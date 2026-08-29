@@ -6,31 +6,25 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
         Schema::create('questions', function (Blueprint $table) {
             $table->id();
 
-            $table->foreignId('position_id')
+            $table->foreignId('interview_id')
                 ->constrained()
-                ->restrictOnDelete();
+                ->cascadeOnDelete();
 
             $table->text('question');
 
-            $table->unsignedTinyInteger('order')->default(1);
+            $table->unsignedInteger('order');
 
-            $table->boolean('is_active')->default(true);
+            $table->string('source', 30)->default('ai');
 
             $table->timestamps();
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
         Schema::dropIfExists('questions');

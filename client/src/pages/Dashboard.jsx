@@ -30,9 +30,14 @@ function Dashboard() {
       try {
         const response = await api.post("/api/interviews/start");
 
-        console.log("INTERVIEW:", response.data);
+        await document.documentElement.requestFullscreen();
 
-        navigate("/interview");
+        navigate("/interview", {
+          state: {
+            interview: response.data.interview,
+            question: response.data.question,
+          },
+        });
       } catch (error) {
         console.error(
           error.response?.data?.message || "Failed to start interview",

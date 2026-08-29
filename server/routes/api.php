@@ -5,6 +5,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\PositionController;
 use App\Http\Controllers\InterviewController;
+use App\Http\Controllers\AnswerController;
 
 Route::get('/users', [AuthController::class, 'index']);
 
@@ -33,4 +34,17 @@ Route::post('/positions', [PositionController::class, 'store']);
 Route::middleware('auth:sanctum')->post(
     '/interviews/start',
     [InterviewController::class, 'start']
+);
+
+// Answers APIs
+
+Route::middleware('auth:sanctum')->post(
+    '/questions/{question}/answer',
+    [AnswerController::class, 'store']
+);
+
+// Finish the interview endpoint
+Route::middleware('auth:sanctum')->post(
+    '/interviews/{interview}/finish',
+    [InterviewController::class, 'finish']
 );
