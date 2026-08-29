@@ -15,6 +15,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
     'finished_at',
     'score',
     'result',
+    'ai_summary'
 ])]
 class Interview extends Model
 {

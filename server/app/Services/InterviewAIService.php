@@ -128,8 +128,7 @@ class InterviewAIService
                 Excellent and professional-level answer.
 
                 Also provide short technical feedback
-                explaining the strengths and weaknesses
-                of the answer.
+                explaining the strengths and weaknesses.
 
                 Return ONLY valid JSON.
 
@@ -157,6 +156,93 @@ class InterviewAIService
             'feedback' => $data['feedback']
                 ?? 'No feedback available.',
         ];
+    }
+
+    public function calculateFinalScore(Interview $interview): int
+    {
+        $interview->load('questions.answer');
+
+        return (int) $interview->questions
+            ->sum(function ($question) {
+                return $question->answer?->score ?? 0;
+            });
+    }
+
+    public function getResult(int $score): string
+    {
+        if ($score < 50) {
+            return 'weak';
+        }
+
+        if ($score < 75) {
+            return 'medium';
+        }
+
+        return 'strong';
+    }
+
+    public function generateFinalSummary(Interview $interview): string
+    {
+        $interview->load([
+            'position',
+            'candidateProfile',
+            'questions.answer',
+        ]);
+
+        $candidate = $interview->candidateProfile;
+
+        $answersText = $interview->questions
+            ->map(function ($question) {
+                return "
+                    Question:
+                    {$question->question}
+
+                    Answer:
+                    {$question->answer?->answer}
+
+                    Score:
+                    {$question->answer?->score}/10
+
+                    AI feedback:
+                    {$question->answer?->ai_feedback}
+                ";
+            })
+            ->implode("\n");
+
+        $response = (new Interviewer())->prompt(
+            "
+                You are preparing a final technical
+                interview summary for a recruiter.
+
+                Candidate:
+                {$candidate->name} {$candidate->surname}
+
+                Position:
+                {$interview->position->name}
+
+                Interview data:
+
+                {$answersText}
+
+                Write a concise professional summary.
+
+                Include:
+                - overall technical impression
+                - strongest technical areas
+                - weakest technical areas
+                - topics that need improvement
+
+                Important:
+                - Use only information supported by the interview.
+                - Do not invent skills or experience.
+                - Do not include a numeric score.
+                - Return only the summary.
+            ",
+            provider: Lab::Groq,
+            model: 'openai/gpt-oss-20b',
+        );
+
+        return (string) $response;
     }
 
     private function getDifficulty(int $order): string

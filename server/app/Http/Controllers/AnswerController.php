@@ -15,8 +15,10 @@ class AnswerController extends Controller
     ) {
     }
 
-    public function store(Request $request, Question $question): JsonResponse
-    {
+    public function store(
+        Request $request,
+        Question $question
+    ): JsonResponse {
         $validatedData = $request->validate([
             'answer' => ['required', 'string'],
         ]);
@@ -59,8 +61,10 @@ class AnswerController extends Controller
             'answer' => $validatedData['answer'],
         ]);
 
-        // AI evaluates the answer.
-        // Candidate will NOT receive this score or feedback.
+        /*
+         * AI evaluates the answer.
+         * Candidate does not receive score or feedback.
+         */
         $evaluation = $this->interviewAIService
             ->evaluateAnswer(
                 $interview,
@@ -74,11 +78,26 @@ class AnswerController extends Controller
 
         $nextOrder = $question->order + 1;
 
-        // Question 10 was answered.
+        /*
+         * If question 10 has been answered,
+         * complete the interview.
+         */
         if ($nextOrder > 10) {
+            $score = $this->interviewAIService
+                ->calculateFinalScore($interview);
+
+            $result = $this->interviewAIService
+                ->getResult($score);
+
+            $summary = $this->interviewAIService
+                ->generateFinalSummary($interview);
+
             $interview->update([
                 'status' => 'completed',
                 'finished_at' => now(),
+                'score' => $score,
+                'result' => $result,
+                'ai_summary' => $summary,
             ]);
 
             return response()->json([
@@ -87,6 +106,9 @@ class AnswerController extends Controller
             ]);
         }
 
+        /*
+         * Generate next AI question.
+         */
         $nextQuestionText = $this->interviewAIService
             ->generateNextQuestion(
                 $interview,
