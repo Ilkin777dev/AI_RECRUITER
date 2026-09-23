@@ -1,0 +1,663 @@
+.dashboard-page {
+  min-height: 100vh;
+  width: 100%;
+
+  color: #221f21;
+
+  font-family: "Archivo", sans-serif;
+
+  box-sizing: border-box;
+
+  padding-bottom: 40px;
+
+  overflow-x: hidden;
+}
+
+.dashboard-page *,
+.dashboard-page *::before,
+.dashboard-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   HEADER / LOGO
+   ========================================================= */
+
+.dashboard-header {
+  width: 100%;
+
+  padding-top: 47px;
+  padding-left: 46px;
+  padding-right: 46px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dashboard-logo {
+  width: auto;
+  height: 48px;
+
+  display: block;
+
+  flex: 0 0 auto;
+}
+
+.dashboard_logo_name {
+  min-width: 0;
+
+  color: #fffeff;
+
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 40px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+.dashboard-main {
+  width: 738px;
+  max-width: calc(100% - 40px);
+
+  margin: 47px auto 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+/* =========================================================
+   COMMON CARD
+   ========================================================= */
+
+.exam-info-card,
+.rules-card,
+.agreement-card {
+  width: 100%;
+
+  overflow: hidden;
+
+  border-radius: 4px;
+
+  border: 1px solid #f0f0f0;
+  background: #fffeff;
+
+  box-shadow:
+    5px 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+  backdrop-filter: blur(8px);
+}
+
+/* =========================================================
+   CARD HEADER
+   ========================================================= */
+
+.card-header {
+  width: 100%;
+  min-height: 48px;
+
+  padding: 12px 20px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.card-header-dark {
+  background: #33375b;
+}
+
+.card-header-light {
+  background: #fffeff;
+
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.card-title {
+  min-width: 0;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+
+  line-height: 24px;
+}
+
+.card-title-light {
+  color: #fffeff;
+}
+
+.card-title-dark {
+  color: #221f21;
+}
+
+/* =========================================================
+   ICONS
+   ========================================================= */
+
+.info-icon,
+.warning-icon {
+  width: 16px;
+  height: 16px;
+
+  flex: 0 0 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-icon svg,
+.warning-icon svg {
+  width: 16px;
+  height: 16px;
+
+  display: block;
+}
+
+/* =========================================================
+   EXAM INFORMATION
+   ========================================================= */
+
+.exam-info-body {
+  width: 100%;
+
+  background: #fffeff;
+
+  padding: 12px 20px;
+}
+
+.info-row {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  column-gap: 32px;
+}
+
+.info-item {
+  min-width: 0;
+
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-label {
+  min-width: 0;
+
+  flex: 0 0 auto;
+
+  color: #898989;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+
+  line-height: 20px;
+
+  white-space: nowrap;
+}
+
+.info-value {
+  min-width: 0;
+  max-width: 65%;
+
+  color: #3b3b3b;
+
+  text-align: right;
+
+  font-family: "Chakra Petch", sans-serif;
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+
+  line-height: 20px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* =========================================================
+   RULES
+   ========================================================= */
+
+.rules-card {
+  background: #fffeff;
+}
+
+.rules-body {
+  padding: 16px 20px;
+}
+
+.rule-item {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: 20px minmax(0, 1fr);
+
+  column-gap: 12px;
+
+  align-items: start;
+
+  margin-bottom: 20px;
+}
+
+.rule-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Number */
+
+.rule-number {
+  width: 20px;
+  height: 20px;
+
+  flex: 0 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 4px;
+
+  background: #f0f0f0;
+
+  color: #33375b;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+
+  line-height: 16px;
+}
+
+/* Rule text */
+
+.rule-text {
+  min-width: 0;
+
+  color: #221f21;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+
+  line-height: 20px;
+
+  overflow-wrap: break-word;
+}
+
+/* =========================================================
+   AGREEMENT
+   ========================================================= */
+
+.agreement-card {
+  background: #fffeff;
+
+  padding: 8px 20px;
+}
+
+.agreement-label {
+  width: 100%;
+
+  display: flex;
+  align-items: flex-start;
+
+  gap: 8px;
+
+  cursor: pointer;
+}
+
+.agreement-checkbox {
+  width: 16px;
+  height: 16px;
+
+  flex: 0 0 16px;
+
+  margin: 4px 0 0;
+  padding: 1px;
+
+  appearance: none;
+
+  border: 1px solid #898989;
+
+  border-radius: 2px;
+
+  background: #fffeff;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agreement-checkbox:checked {
+  background: #33375b;
+
+  border-color: #33375b;
+}
+
+.agreement-checkbox:checked::after {
+  content: "";
+
+  width: 5px;
+  height: 9px;
+
+  border-right: 2px solid #fffeff;
+  border-bottom: 2px solid #fffeff;
+
+  transform: rotate(45deg);
+
+  margin-top: -2px;
+}
+
+.agreement-text {
+  min-width: 0;
+
+  color: #221f21;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+
+  line-height: 24px;
+
+  overflow-wrap: break-word;
+}
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.dashboard-error {
+  width: 100%;
+
+  padding: 12px 16px;
+
+  border-radius: 4px;
+
+  background: #fffeff;
+
+  color: #b42318;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* =========================================================
+   START BUTTON
+   ========================================================= */
+
+.start-button {
+  display: flex;
+
+  width: 100%;
+  height: 48px;
+
+  padding: 12px 24px;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 8px;
+
+  align-self: stretch;
+
+  border-radius: 4px;
+  border: 1px solid #fffeff;
+
+  background: #fffeff;
+  color: #33375b;
+
+  font-family: "Archivo", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+/* Hover */
+
+.start-button:hover:not(:disabled) {
+  border-color: #2e3253;
+  background: #f7f7f7;
+  color: #2e3253;
+}
+
+/* Focus */
+
+.start-button:focus {
+  border-color: #33375b;
+  background: #fffeff;
+  color: #33375b;
+
+  outline: none;
+}
+
+/* Keyboard focus */
+
+.start-button:focus-visible {
+  border-color: #33375b;
+  background: #fffeff;
+  color: #33375b;
+
+  outline: 2px solid rgba(51, 55, 91, 0.2);
+  outline-offset: 1px;
+}
+
+/* Pressed */
+
+.start-button:active:not(:disabled) {
+  border-color: #242741;
+  background: #ebebef;
+  color: #242741;
+}
+
+/* Disabled */
+
+.start-button:disabled {
+  cursor: not-allowed;
+}
+
+/* =========================================================
+   LOGOUT
+   ========================================================= */
+
+.logout-button {
+  align-self: center;
+
+  border: none;
+
+  background: transparent;
+
+  color: #fffeff;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 14px;
+  font-weight: 400;
+
+  line-height: 20px;
+
+  cursor: pointer;
+
+  padding: 4px 8px;
+}
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.dashboard-loading {
+  width: 738px;
+  max-width: calc(100% - 40px);
+
+  margin: 100px auto;
+
+  padding: 32px;
+
+  background: #fffeff;
+
+  border-radius: 4px;
+}
+
+.dashboard-loading h1 {
+  margin: 0 0 12px;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 24px;
+  font-weight: 500;
+
+  line-height: 32px;
+}
+
+.dashboard-loading p {
+  margin: 0;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 16px;
+
+  line-height: 24px;
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET / SMALL DESKTOP
+   ========================================================= */
+
+@media (max-width: 800px) {
+  .dashboard-header {
+    padding-top: 24px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .dashboard-main {
+    width: 100%;
+    max-width: calc(100% - 32px);
+
+    margin-top: 32px;
+  }
+
+  .info-row {
+    grid-template-columns: 1fr;
+
+    column-gap: 0;
+  }
+
+  .info-item:last-child {
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .rules-body {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .agreement-card {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 520px) {
+  .dashboard-main {
+    max-width: calc(100% - 24px);
+
+    margin-top: 24px;
+  }
+
+  .dashboard-header {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .dashboard_logo_name {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .card-header {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .exam-info-body {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .info-item {
+    gap: 8px;
+  }
+
+  .info-value {
+    max-width: 60%;
+
+    white-space: normal;
+
+    text-align: right;
+
+    overflow-wrap: anywhere;
+  }
+
+  .agreement-text {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .start-button {
+    height: 48px;
+  }
+}

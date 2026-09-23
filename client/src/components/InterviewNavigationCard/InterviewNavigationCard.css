@@ -1,0 +1,211 @@
+/* =========================================
+   INTERVIEW QUESTION NAVIGATION
+   ========================================= */
+
+.interview-navigation-card {
+  width: 255px;
+  height: 350px;
+
+  display: flex;
+  padding: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+
+  box-sizing: border-box;
+
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+
+  box-shadow:
+    0 1px 3px 0 rgba(0, 0, 0, 0.1),
+    0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+
+.interview-navigation-title {
+  margin: 0;
+
+  color: #221f21;
+
+  font-family: "Archivo", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+/* Question numbers */
+
+.interview-question-numbers {
+  display: grid;
+  grid-template-columns: repeat(5, 36.3px);
+  gap: 8px;
+
+  width: 100%;
+}
+
+.interview-question-number {
+  display: flex;
+  width: 36.3px;
+  height: 36.3px;
+
+  padding: 0;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  border: 0;
+  border-radius: 4px;
+
+  background: #f0f0f0;
+
+  color: #6b6b6b;
+  text-align: center;
+
+  font-family: "Archivo", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+.interview-question-number--current {
+  background: #33375b;
+
+  color: #fffeff;
+}
+.interview-question-number--answered {
+  background-color: #d0bf92;
+  color: #fffeff;
+}
+
+/* Question statuses */
+
+.interview-question-statuses {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 8px;
+
+  width: 100%;
+}
+
+.interview-question-status {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  color: #221f21;
+
+  font-family: "Archivo", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+/* Status square */
+
+.interview-status-box {
+  display: block;
+
+  width: 14px;
+  height: 14px;
+
+  flex-shrink: 0;
+
+  border-radius: 4px;
+}
+
+.interview-status-box--current {
+  background: #33375b;
+}
+
+.interview-status-box--answered {
+  background: #d0bf92;
+}
+
+.interview-status-box--unanswered {
+  background: #d1d1d1;
+}
+
+/* Finish button */
+
+.interview-finish-button {
+  display: flex;
+
+  height: 36px;
+
+  padding: 8px 16px;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 4px;
+
+  border-radius: 4px;
+  border: 1px solid #c0c1cc;
+  background: #33375b;
+
+  color: #fffeff;
+
+  font-family: "Archivo", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+/* Hover */
+.interview-finish-button:hover {
+  border-color: #2e3253;
+  background: #2e3253;
+  color: #fffeff;
+}
+
+/* Focus */
+.interview-finish-button:focus-visible {
+  border: 1px solid #33375b;
+  background: #33375b;
+  color: #fffeff;
+  outline: none;
+}
+
+/* Pressed */
+.interview-finish-button:active {
+  border-color: #242741;
+  background: #242741;
+  color: #fffeff;
+}
+
+/* Answered question numbers */
+.interview-question-number--answered {
+  cursor: not-allowed;
+}
+
+/* Disabled question buttons */
+.interview-question-number:disabled {
+  cursor: not-allowed;
+}
+
+/* Finish button when not all questions are answered */
+.interview-finish-button:disabled {
+  cursor: not-allowed;
+  background: #c0c1cc;
+
+  color: #33375b;
+}

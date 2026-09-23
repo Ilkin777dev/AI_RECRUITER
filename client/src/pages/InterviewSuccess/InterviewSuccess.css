@@ -1,0 +1,343 @@
+.interview-success-page {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  font-family: "Archivo", sans-serif;
+}
+
+/* Header */
+
+.interview-success-header {
+  width: 100%;
+  height: 88px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 24px 48px;
+  box-sizing: border-box;
+
+  position: relative;
+  z-index: 2;
+}
+
+.interview-success-brand {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  gap: 8px;
+  flex-shrink: 0;
+}
+.dashboard-logo {
+  width: auto;
+  height: 48px;
+  width: 48px;
+
+  display: block;
+}
+.dashboard_logo_name {
+  color: #fffeff;
+
+  /* Primary/Title/Medium */
+  font-family: "Chakra Petch";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 40px; /* 125% */
+}
+
+.interview-success-register-button {
+  display: flex;
+  height: 40px;
+  padding: 10px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+
+  border-radius: 4px;
+  border: 1px solid #fffeff;
+  background: #fffeff;
+
+  color: #33375b;
+
+  /* Secondary/Label/Medium */
+  font-family: Archivo;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px;
+
+  cursor: pointer;
+  box-sizing: border-box;
+
+  transition: opacity 0.2s ease;
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.interview-success-register-button:hover {
+  opacity: 0.9;
+}
+
+.interview-success-register-button:active {
+  opacity: 0.8;
+}
+
+/* Main */
+
+.interview-success-content {
+  min-height: calc(100vh - 88px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 48px;
+
+  box-sizing: border-box;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* White card */
+
+.interview-success-card {
+  width: 100%;
+  max-width: 470px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 40px;
+
+  box-sizing: border-box;
+
+  border-radius: 16px;
+
+  background: #fffeff;
+
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.08),
+    0 4px 6px -4px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo */
+
+.interview-success-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.interview-success-logo-box {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1/1;
+
+  border-radius: 4px;
+  background: #33375b;
+}
+
+.interview-success-logo-box svg {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  aspect-ratio: 1/1;
+}
+
+.interview-success-logo-name {
+  color: #33375b;
+
+  /* Primary/Subheading/Medium */
+  font-family: "Chakra Petch";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 32px; /* 133.333% */
+}
+/* Text */
+
+.interview-success-text {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  margin-top: 32px;
+}
+
+.interview-success-title {
+  width: 100%;
+  margin: 0;
+
+  color: #33375b;
+  text-align: center;
+
+  /* Primary/Title/Medium */
+  font-family: "Chakra Petch";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 40px; /* 125% */
+}
+
+.interview-success-subtitle {
+  width: 100%;
+
+  margin: 8px 0 0;
+
+  color: #616161;
+  text-align: center;
+
+  /* Secondary/Body/Regular */
+  font-family: Archivo;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+}
+
+/* Bağla */
+
+.interview-success-close-button {
+  display: flex;
+  height: 48px;
+
+  padding: 12px 24px;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 8px;
+
+  align-self: stretch;
+
+  margin-top: 40px;
+
+  border-radius: 4px;
+
+  border: 1px solid #33375b;
+
+  background: #33375b;
+
+  color: #fffeff;
+
+  /* Secondary/Body/Medium */
+  font-family: Archivo;
+
+  font-size: 16px;
+
+  font-style: normal;
+
+  font-weight: 500;
+
+  line-height: 24px;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+/* Hover */
+.interview-success-close-button:hover {
+  border-color: #2e3253;
+  background: #2e3253;
+  color: #fffeff;
+}
+
+/* Focus */
+.interview-success-close-button:focus-visible {
+  border: 1px solid #33375b;
+  background: #33375b;
+  color: #fffeff;
+  outline: none;
+}
+
+/* Pressed */
+.interview-success-close-button:active {
+  border-color: #242741;
+  background: #242741;
+  color: #fffeff;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .interview-success-header {
+    height: 72px;
+    padding: 16px 24px;
+  }
+
+  .interview-success-header-logo {
+    width: 100px;
+  }
+
+  .interview-success-content {
+    min-height: calc(100vh - 72px);
+    padding: 24px;
+  }
+
+  .interview-success-card {
+    max-width: 400px;
+    padding: 32px;
+  }
+
+  .interview-success-title {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .interview-success-subtitle {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .interview-success-subtitle-break {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .interview-success-header {
+    padding: 16px;
+  }
+
+  .interview-success-content {
+    padding: 16px;
+  }
+
+  .interview-success-card {
+    padding: 32px 24px;
+    border-radius: 12px;
+  }
+
+  .interview-success-logo {
+    width: 110px;
+  }
+
+  .interview-success-text {
+    margin-top: 24px;
+  }
+
+  .interview-success-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .interview-success-close-button {
+    margin-top: 32px;
+  }
+}

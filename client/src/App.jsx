@@ -1,14 +1,14 @@
-import { Routes, Route } from 'react-router-dom'
-import './App.css'
+import { Routes, Route } from "react-router-dom";
 
 // Pages import
-import Register from './pages/Register'
-import Login from './pages/Login'
-import Dashboard from './pages/Dashboard'
-import Interview from './pages/Interview';
+import Register from "./pages/Register";
+import Login from "./pages/Login";
+import Dashboard from "./pages/Dashboard/Dashboard";
+import Interview from "./pages/Interview/Interview";
 
 // Components import
-import ProtectedRoute from './components/ProtectedRoute';
+import ProtectedRoute from "./components/ProtectedRoute";
+import ExamProctoring from "./components/ExamProctoring";
 
 function App() {
   return (
@@ -27,7 +27,9 @@ function App() {
         path="/interview"
         element={
           <ProtectedRoute>
-            <Interview />
+            <ExamProctoring active={true}>
+              <Interview />
+            </ExamProctoring>
           </ProtectedRoute>
         }
       />
@@ -35,4 +37,4 @@ function App() {
   );
 }
 
-export default App
+export default App;

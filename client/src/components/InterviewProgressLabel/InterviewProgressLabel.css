@@ -1,0 +1,18 @@
+.interview-progress-label {
+  display: flex;
+  width: 100%;
+  min-height: 16px;
+  align-items: center;
+  justify-content: space-between;
+  color: #4c4c4c;
+  font-family: "Archivo", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+  margin-bottom: 4px;
+}
+
+.interview-progress-label span:last-child {
+  color: #6b6b6b;
+}

@@ -1,32 +1,33 @@
-import { useEffect, useState } from 'react';
-import { Navigate } from 'react-router-dom';
-import api from '../api/axios';
+import { useEffect, useState } from "react";
+import { Navigate } from "react-router-dom";
+import api from "../api/axios";
 
 function ProtectedRoute({ children }) {
-    const [isAuthenticated, setIsAuthenticated] = useState(null);
+  const [isAuthenticated, setIsAuthenticated] = useState(null);
 
-    useEffect(() => {
-        const checkAuth = async () => {
-            try {
-                await api.get('/api/me');
-                setIsAuthenticated(true);
-            } catch (error) {
-                setIsAuthenticated(false);
-            }
-        };
+  useEffect(() => {
+    const checkAuth = async () => {
+      try {
+        await api.get("/api/me");
+        setIsAuthenticated(true);
+      } catch (error) {
+        setIsAuthenticated(false);
+        console.log(error);
+      }
+    };
 
-        checkAuth();
-    }, []);
+    checkAuth();
+  }, []);
 
-    if (isAuthenticated === null) {
-        return <p>Loading...</p>;
-    }
+  if (isAuthenticated === null) {
+    return <p>Loading...</p>;
+  }
 
-    if (!isAuthenticated) {
-        return <Navigate to="/login" replace />;
-    }
+  if (!isAuthenticated) {
+    return <Navigate to="/login" replace />;
+  }
 
-    return children;
+  return children;
 }
 
 export default ProtectedRoute;

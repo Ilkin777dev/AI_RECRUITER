@@ -1,0 +1,245 @@
+.interview-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 24px;
+
+  background: rgba(16, 24, 40, 0.55);
+
+  box-sizing: border-box;
+}
+
+.interview-modal {
+  width: 100%;
+  max-width: 464px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 48px 32px;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  box-shadow:
+    5px 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  box-sizing: border-box;
+}
+
+.interview-modal-content {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+/* MAIN TEXT */
+
+.interview-modal-title {
+  width: 100%;
+
+  margin: 0;
+
+  color: #101828;
+
+  text-align: center;
+
+  color: #101828;
+  text-align: center;
+
+  /* Primary/Subheading/Semi Bold */
+  font-family: "Chakra Petch";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 32px; /* 133.333% */
+
+  box-sizing: border-box;
+}
+
+/* SUB TEXT */
+
+.interview-modal-description {
+  width: 100%;
+
+  margin: 8px 0 0;
+
+  color: #4a5565;
+
+  text-align: center;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 16px;
+
+  font-style: normal;
+
+  font-weight: 400;
+
+  line-height: 24px;
+
+  box-sizing: border-box;
+}
+
+/* BUTTONS */
+
+.interview-modal-actions {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  margin-top: 24px;
+
+  box-sizing: border-box;
+}
+
+.interview-modal-button {
+  min-width: 0;
+
+  flex: 1 0 0;
+
+  height: 40px;
+
+  padding: 10px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 4px;
+
+  border-radius: 4px;
+
+  font-family: "Archivo", sans-serif;
+
+  font-size: 14px;
+
+  font-style: normal;
+
+  font-weight: 500;
+
+  line-height: 20px;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+/* FIRST BUTTON */
+
+.interview-modal-button--cancel {
+  border: 1px solid #33375b;
+
+  background: #fffeff;
+
+  color: #33375b;
+}
+
+.interview-modal-button--cancel:hover {
+  border: 1px solid #33375b;
+
+  background: #fffeff;
+
+  color: #33375b;
+}
+
+.interview-modal-button--cancel:active {
+  border: 1px solid #242741;
+
+  background: #ebebef;
+
+  color: #242741;
+}
+
+/* SECOND BUTTON */
+
+.interview-modal-button--confirm {
+  border: 1px solid #33375b;
+
+  background: #33375b;
+
+  color: #fffeff;
+}
+
+.interview-modal-button--confirm:hover {
+  border: 1px solid #2e3253;
+
+  background: #2e3253;
+
+  color: #fffeff;
+}
+
+.interview-modal-button--confirm:active {
+  border: 1px solid #242741;
+
+  background: #242741;
+
+  color: #fffeff;
+}
+
+.interview-modal-button:focus-visible {
+  outline: 2px solid #33375b;
+
+  outline-offset: 2px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .interview-modal-overlay {
+    padding: 16px;
+  }
+
+  .interview-modal {
+    max-width: 464px;
+
+    padding: 40px 24px;
+
+    border-radius: 8px;
+  }
+
+  .interview-modal-title {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .interview-modal-description {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .interview-modal-actions {
+    gap: 12px;
+  }
+
+  .interview-modal-button {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
