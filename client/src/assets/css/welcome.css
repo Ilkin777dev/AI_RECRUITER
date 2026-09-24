@@ -1,0 +1,23 @@
+.welcome-btn button {
+  padding: 10px 25px;
+  border-radius: 4px;
+  border: 1px solid #fffeff;
+  background: #fffeff;
+  font-family: var(--heading);
+  color: #33375b;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.welcome-content h1 span {
+  font-family: "chakra", sans-serif;
+}
+.welcome-content h1 {
+  font-size: 48px;
+}
+
+.welcome-content p {
+  width: 950px;
+  font-size: 24px;
+  text-align: center;
+}

@@ -1,0 +1,46 @@
+.verify {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  border-radius: 8px;
+
+  background-color: white;
+  color: black;
+}
+.verify .default-top-left {
+  color: #33375b;
+}
+.verify .verify-title {
+  margin-top: 64px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+.verify .verify-title h3 {
+  font-size: 20px;
+  color: #3b3b3b;
+}
+.verify .verify-title p {
+  margin: 8px 0 0 0;
+  font-size: 14px;
+  color: #6b6b6b;
+}
+.verify .verify-title p a {
+  color: #6b6b6b;
+}
+.verify-content p {
+  font-size: 15px;
+  color: #616161;
+  width: 400px;
+  line-height: normal;
+}
+.verify-content h2 {
+  font-size: 40px;
+  font-family: "chakra", sans-serif;
+  color: #33375b;
+  padding: 25px 0 5px 0;
+}

@@ -1,0 +1,214 @@
+.default-register-content:has(.cv-analysis) {
+  width: 600px;
+}
+.default-register-content:has(.cv-analysis) p {
+  width: 100%;
+}
+.cv-analysis {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+  row-gap: 32px;
+  padding-bottom: 32px;
+}
+/* add cv */
+.cv-analysis .cv-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 32px;
+  width: 100%;
+  border: 1px dashed #bbbbbb;
+  padding: 32px;
+  box-sizing: border-box;
+  border-radius: 8px;
+}
+.cv-analysis .cv-section button,
+.cv-analysis .url-section button {
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid #33375b;
+  color: #33375b;
+  background-color: white;
+  cursor: pointer;
+  font-weight: 500;
+  outline: none;
+}
+.cv-analysis .cv-section .cv-section-content {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+  align-items: center;
+}
+.cv-analysis .cv-section .cv-section-content p {
+  color: #2d2d2d;
+  font-size: 20px;
+  font-weight: 500;
+}
+.cv-analysis .cv-section .cv-section-content span {
+  color: #616161;
+  font-size: 14px;
+  font-weight: 400;
+  display: block;
+}
+.cv-analysis .cv-section .selected-file {
+  width: 100%;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #616161;
+  height: 20px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cv-analysis .url-section {
+  width: 100%;
+}
+.cv-analysis .url-section label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.cv-analysis .url-section .url-input-wrapper {
+  width: 100%;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #d1d1d1;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+.cv-analysis .url-section .url-input-wrapper input {
+  flex: 1;
+  height: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 0 16px;
+  font-size: 14px;
+  background: transparent;
+}
+.cv-analysis .url-section .url-input-wrapper input::placeholder {
+  color: #6b6b6b;
+}
+.cv-analysis .url-section .url-input-wrapper .url-input-wrapper-btn {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  height: 100%;
+  padding: 0 20px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+}
+/* analysis cv */
+.skills {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 20px;
+}
+.skills .technical-skills,
+.skills .soft-skills,
+.skills .suitable-positions {
+  display: flex;
+  column-gap: 10px;
+  justify-content: flex-start;
+}
+.skills .technical-skills span,
+.skills .soft-skills span,
+.skills .suitable-positions span {
+  font-size: 14px;
+  border-radius: 9999px;
+  padding: 4px 12px;
+  font-weight: 500;
+}
+.skills .technical-skills span {
+  color: #2563eb;
+  background-color: #e9effd;
+  border: 1px solid #2563eb;
+}
+.skills .technical-skills span {
+  color: #2563eb;
+  background-color: #e9effd;
+  border: 1px solid #2563eb;
+}
+.skills .soft-skills span {
+  color: #c56c05;
+  background-color: #fbf1e6;
+  border: 1px solid #e19238;
+}
+.skills .suitable-positions span {
+  color: #149443;
+  background-color: #e8f6ed;
+  border: 1px solid #45b56e;
+}
+.skills > div p {
+  display: flex;
+  align-items: flex-start;
+  align-items: center;
+  column-gap: 8px;
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.skills > div:nth-child(1) p {
+  color: #225ad6;
+}
+.skills > div:nth-child(2) p {
+  color: #c56c05;
+}
+.skills > div:nth-child(3) p {
+  color: #149443;
+}
+.add-skills {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 20px;
+}
+.add-skills p {
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+  background-color: #fce9e9;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #dc2626;
+  text-align: left;
+}
+.add-skills p span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #dc2626;
+  padding: 5px;
+  border-radius: 50%;
+
+  width: 10px;
+  height: 10px;
+}
+.add-skills textarea {
+  padding: 16px;
+  box-sizing: border-box;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+  outline: none;
+  resize: none;
+}
+.add-skills textarea::placeholder {
+  color: #898989;
+  font-weight: 500;
+}

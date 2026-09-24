@@ -1,3 +1,30 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("./assets/images/welcome-img-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.app::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(51, 55, 91, 0.9) 0%,
+    rgba(46, 50, 83, 0.85) 25%,
+    rgba(36, 39, 65, 0.8) 50%,
+    rgba(21, 23, 38, 0.9) 100%
+  );
+  z-index: 1;
+}
+.app > * {
+  position: relative;
+  z-index: 2;
+}
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -167,7 +194,7 @@
 
   &::before,
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     top: -4.5px;
     border: 5px solid transparent;

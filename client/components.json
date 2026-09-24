@@ -1,0 +1,14 @@
+{
+ 
+  "style": "default",
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils",
+    "ui": "@/components/ui",
+    "animated": "@/components/animated",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
+  },
+  "hasSrcDir": true
+}
